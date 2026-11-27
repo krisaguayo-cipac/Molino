@@ -74,7 +74,7 @@ layout: post
 
   <p>He is best remembered as a poet and philosopher—though this is where the question of knowing gets complicated. Only about thirty-four poems can be attributed to him with any certainty, drawn from colonial-era manuscripts collected decades after his death. The most famous poem associated with him, "Amo el canto del zenzontle," is widely considered a later composition rather than his own words. Even the poems that are attributed to him passed through the hands of Spanish-era compilers and translators, which means what we "know" of Nezahualcóyotl's voice is itself a layered thing—fragments, filtered through loss and reconstruction. That uncertainty is part of what makes him a fitting companion for a post about personal mythologies and the limits of complete knowledge.</p>
 
-  <h2>Sources</h2>
+   <h2>Sources</h2>
   <ul>
     <li>"Nezahualcóyotl." <em>Encyclopaedia Britannica</em>. https://www.britannica.com/biography/Nezahualcoyotl.</li>
     <li>"Nezahualcóyotl." <em>Wikipedia</em>. https://en.wikipedia.org/wiki/Nezahualc%C3%B3yotl.</li>
