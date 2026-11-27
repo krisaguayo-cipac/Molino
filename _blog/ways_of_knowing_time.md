@@ -9,13 +9,13 @@ layout: post
 
   <p>The Mesoamerican Calendar is a cyclical organization of time based on environmental, celestial, and divinatory observations. Today the calendar is no longer regulated trade across vast reaches of our continent; instead its predominant use is as a divination tool, relating the days of its practitioners to the beginning of the cosmos.</p>
 
-  <p>Displaced people compose the predominant population in the countries of the Americas. This includes descendants of Indigenous Americans and Africans, but also displaced Asian and European communities. In Salish communities, when introductions are held, you represent yourself, but also everyone who came before you. You announce the origin of your parents, grandparents, and whomever else you carry. This roots Salish relations in antiquity. Today we live in a world where many people do not know their origins, and have instead reported to nation-state identities, such as &ldquo;White&rdquo; or &ldquo;Mexican.&rdquo;</p>
+  <p>Displaced people compose the predominant population in the countries of the Americas. This includes descendants of Indigenous Americans and Africans, but also displaced Asian and European communities. In Salish communities, when introductions are held, you represent yourself, but also everyone who came before you. You announce the origin of your parents, grandparents, and whomever else you carry. This roots Salish relations in antiquity. Today we live in a world where many people do not know their origins or how to relate to antiquity, and  instead identify by diffuse identities such as "white" or nation-state identities, such as &ldquo;American (US)&rdquo; or &ldquo;Mexican.&rdquo;</p>
 
-  <p>The Mesoamerican calendar provides a way of knowing time, with narrative roots in antiquity, and possibly relationships to other branches of life&rsquo;s evolutionary tree, as well as physics concepts such as the singularity which resulted in the big bang, in addition to celestial objects such as Venus. The Mesoamerican calendar roots time as a movement on a stage tracking the stars alongside earth&rsquo;s cycles.</p>
+  <p>The Mesoamerican calendar provides a way of knowing time, with narrative roots in antiquity, and possibly relationships to other branches of life&rsquo;s evolutionary tree, as well as physics concepts such as the singularity which resulted in the big bang, in addition to celestial objects such as Venus. The Mesoamerican calendar roots time as a movement on a stage tracking the stars alongside earth&rsquo;s cycles. These qualities's will be explored in future blog posts</p>
 
   <p>While it cannot be proven that the theistic qualities of this calendar&mdash;that which incorporates gods and celestial beasts&mdash;are factual, it is factual that earth cycles and celestial cycles at some point shared a rhythm, and that these conditions overall experienced fewer climatic disasters, due to an inherent cultural aptitude towards reciprocity and respect towards others&rsquo; environment. Something which is lacking today.</p>
 
-  <p>This blog post aims to open a doorway towards a different way of relating to each other, the earth, heavens, and creation, and is intended to support the practice of observing Mesoamerican Time alongside our Gregorian Time. This is to promote the broadening of human awareness and integration with the continent and its peoples.</p>
+  <p>This blog post aims to introduce a doorway towards a different way of relating to each other, the earth, heavens, and creation, and is intended to support the practice of observing Mesoamerican Time alongside our Gregorian Time. This is to promote the broadening of human awareness and integration with the continent, its peoples, and deep time</p>
 
   <h2>Time Keeping As a Way of Belonging: Developing a Personal Mythology</h2>
 
@@ -44,3 +44,26 @@ layout: post
   <p>Can a personal mythology stand in for lost ancestral ways of knowing?<br>
   Is that sufficient to take a stand against the displacement and loss of knowledge and traditions?</p>
 </blockquote>
+
+  <h2>A Poem Attributed to the Historical Nezahualcóyotl</h2>
+
+  <p>The historical Nezahualcóyotl, writing (or written) centuries before, arrived at a similar threshold. In the poem commonly titled "Por fin lo comprende mi corazón," the speaker asks a question that is similar to the pre my poem asks: can what we build in the mind stand against disappearance?</p>
+
+  <blockquote class="poem">
+    <p><strong>Nahuatl</strong><br>
+    Quic oc tlamati noyollo:<br>
+    nic caqui in cuicatl,<br>
+    nic itta in xochitl.<br>
+    Maca in cuetlahuia in tlalticpac!<br>
+    <em>(Romances de los Señores de la Nueva España, fol. 19)</em></p>
+    <p><strong>Spanish</strong> <em>(trans. Ángel María Garibay)</em><br>
+    Por fin lo comprende mi corazón:<br>
+    escucho un canto,<br>
+    contemplo una flor:<br>
+    ¡Ojalá no se marchiten!</p>
+    <p><strong>English</strong><br>
+    At last I understand my heart:<br>
+    I hear a song,<br>
+    I see a flower:<br>
+    May they never wither!</p>
+  </blockquote>
