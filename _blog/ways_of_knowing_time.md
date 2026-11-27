@@ -31,8 +31,7 @@ layout: post
   I have waited and waited for someone to come and confirm it.<br>
   No one has arrived, or perhaps if they have, and I do not see them.</p>
   <p>Oh how many ways there must be of knowing the song of creation.<br>
-  At least 8 billion if you account for humans alone.<br>
-  Trillions if we consider everything that is alive and moving.<br>
+  Trillions upon trillions if we consider everything that has lived or is living.<br>
   There must be blooming everywhere.</p>
   <p>What do the children carry?<br>
   Do they see a time&rsquo;s horizons expand or close in on them?<br>
