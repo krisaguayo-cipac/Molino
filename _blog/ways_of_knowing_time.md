@@ -39,7 +39,7 @@ layout: post
   Do they see their death as transition or their demise?<br>
   What do the Women, Men, Trans/Third-Gendered, and other people carry?</p>
   <p>Can a personal mythology stand in for lost ancestral ways of knowing?<br>
-  Is that sufficient to take a stand against the displacement and loss of knowledge and traditions?</p>
+  Is that sufficient to take a stand against the displacement and loss of knowledge and tradition?</p>
 </blockquote>
 
   <h2>A Poem Attributed to the Historical Nezahualcóyotl</h2>
