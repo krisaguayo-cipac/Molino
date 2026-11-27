@@ -67,3 +67,18 @@ layout: post
     I see a flower:<br>
     May they never wither!</p>
   </blockquote>
+
+  <h2>Who Was Nezahualcóyotl?</h2>
+
+  <p>Nezahualcóyotl (1402–1472) was a ruler (<em>tlatoani</em>) of the city-state of Texcoco in pre-Columbian Mexico, and a founding member of the Triple Alliance often called the Aztec Empire. He was not Mexica (Aztec) himself; his people were the Acolhua, another Nahua group settled on the eastern shore of Lake Texcoco. His name means something like "Coyote Who Fasts" or "Hungry Coyote" in Nahuatl.</p>
+
+  <p>His youth was marked by exile: when he was fifteen, the Tepanecs of Azcapotzalco conquered Texcoco and killed his father. He fled, returned, fled again, and eventually led a coalition that reconquered his homeland in 1428–1429. He ruled for roughly four decades, during which Texcoco became a renowned center of learning and poetry</p>
+
+  <p>He is best remembered as a poet and philosopher—though this is where the question of knowing gets complicated. Only about thirty-four poems can be attributed to him with any certainty, drawn from colonial-era manuscripts collected decades after his death. The most famous poem associated with him, "Amo el canto del zenzontle," is widely considered a later composition rather than his own words. Even the poems that are attributed to him passed through the hands of Spanish-era compilers and translators, which means what we "know" of Nezahualcóyotl's voice is itself a layered thing—fragments, filtered through loss and reconstruction. That uncertainty is part of what makes him a fitting companion for a post about personal mythologies and the limits of complete knowledge.</p>
+
+  <h2>Sources</h2>
+  <ul>
+    <li>"Nezahualcóyotl." <em>Encyclopaedia Britannica</em>. https://www.britannica.com/biography/Nezahualcoyotl.</li>
+    <li>"Nezahualcóyotl." <em>Wikipedia</em>. https://en.wikipedia.org/wiki/Nezahualc%C3%B3yotl.</li>
+    <li>Johansson, Patrick. "Amo el canto del zenzontle: ¿un poema de Nezahualcóyotl?" <em>Estudios de Cultura Náhuatl</em> 30 (1999): 279–301.</li>
+  </ul>
