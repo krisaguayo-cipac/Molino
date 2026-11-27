@@ -71,6 +71,7 @@ layout: post
 
   <p>His youth was marked by exile: when he was fifteen, the Tepanecs of Azcapotzalco conquered Texcoco and killed his father. He fled, returned, fled again, and eventually led a coalition that reconquered his homeland in 1428–1429. He ruled for roughly four decades, during which Texcoco became a renowned center of learning and poetry</p>
 
+<p> After the death of Moctezuma II, Nezahualcóyotl assumed govenatorial control of the Mexica empire. He was controlled, and later mutilated to die at the hands of Cortez, who tortured Nezahualcóyotl for information on the location of gold</p>
 <h2>Sources</h2>
 <ul>
 <li>"Nezahualcóyotl." <em>Encyclopaedia Britannica</em>. https://www.britannica.com/biography/Nezahualcoyotl.</li>
