@@ -22,30 +22,25 @@ layout: post
   <p class="attribution">The following is written in the format of poems written by Nezalhuacoyotl, whose writing comes from the experience of having dialogues with himself and the universe.</p>
 
   <blockquote class="poem">
-    <p>How do I allow myself to belong to you, Universe?<br>
-    Who can tell me how I came to be, from nothing something, and serve as the authority of knowledge.<br>
-    Who can teach me that, will you?</p>
-
-    <p>I thought scientists had answers!<br>
-    I wanted to cloak myself in them.<br>
-    But from being among them, I&rsquo;ve learned that no one carries complete knowledge.<br>
-    We all possess aspects of the truth.</p>
-
-    <p>In my mind, I have built a way-of-knowing.<br>
-    I have waited and waited for someone to come and confirm it.<br>
-    No one has arrived, or perhaps if they have, and I do not see them.</p>
-
-    <p>Oh how many ways there must be of knowing the song of creation.<br>
-    At least 8 billion if you account for humans alone.<br>
-    Trillions if we consider everything that is alive and moving.<br>
-    There must be blooming everywhere.</p>
-
-    <p>What do the children carry?<br>
-    Do they see a time&rsquo;s horizons expand or close in on them?<br>
-    What do the Elders carry?<br>
-    Do they see their death as transition or their demise?<br>
-    What do the Women, Men, Trans/Third-Gendered, and other people carry?</p>
-
-    <p>Can a personal mythology stand in for lost ancestral ways of knowing?<br>
-    Is that sufficient to take a stand against the displacement and loss of knowledge and traditions?</p>
-  </blockquote>
+  <p>How do I allow myself to belong to you, Universe?<br>
+  Who can tell me how I came to be, from nothing something, and serve as the authority of knowledge.<br>
+  Who can teach me that, will you?</p>
+  <p>I thought scientists had answers!<br>
+  I wanted to cloak myself in them.<br>
+  But from being among them, I&rsquo;ve learned that no one carries complete knowledge.<br>
+  We all possess aspects of the truth.</p>
+  <p>In my mind, I have built a way-of-knowing.<br>
+  I have waited and waited for someone to come and confirm it.<br>
+  No one has arrived, or perhaps if they have, and I do not see them.</p>
+  <p>Oh how many ways there must be of knowing the song of creation.<br>
+  At least 8 billion if you account for humans alone.<br>
+  Trillions if we consider everything that is alive and moving.<br>
+  There must be blooming everywhere.</p>
+  <p>What do the children carry?<br>
+  Do they see a time&rsquo;s horizons expand or close in on them?<br>
+  What do the Elders carry?<br>
+  Do they see their death as transition or their demise?<br>
+  What do the Women, Men, Trans/Third-Gendered, and other people carry?</p>
+  <p>Can a personal mythology stand in for lost ancestral ways of knowing?<br>
+  Is that sufficient to take a stand against the displacement and loss of knowledge and traditions?</p>
+</blockquote>
