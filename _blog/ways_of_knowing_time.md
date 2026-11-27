@@ -4,7 +4,6 @@ layout: post
 ---
 
 <h1>Ways of Knowing Time</h1>
-  <p class="subtitle">History, Astronomy, and Divination in Mesoamerica</p>
 
   <p>Time keeping systems vary across the world, and each offers distinct qualities that contribute to the sum of ways there is to experience reality. Organization of Time in human culture has been known as cyclical and linear, amongst episodic, lunar, solar, and many other number of ways. Humans have been incredibly ingenious in devising diverse ways of knowing time.</p>
 
@@ -50,5 +49,3 @@ layout: post
     <p>Can a personal mythology stand in for lost ancestral ways of knowing?<br>
     Is that sufficient to take a stand against the displacement and loss of knowledge and traditions?</p>
   </blockquote>
-
-</body>
