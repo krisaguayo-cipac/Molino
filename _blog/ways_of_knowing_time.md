@@ -3,8 +3,6 @@ title: "Ways of Knowing Time"
 layout: post
 ---
 
-<h1>Ways of Knowing Time</h1>
-
   <p>Time keeping systems vary across the world, and each offers distinct qualities that contribute to the sum of ways there is to experience reality. Organization of Time in human culture has been known as cyclical and linear, amongst episodic, lunar, solar, and many other number of ways. Humans have been incredibly ingenious in devising diverse ways of knowing time.</p>
 
   <p>The Mesoamerican Calendar is a cyclical organization of time based on environmental, celestial, and divinatory observations. Today the calendar is no longer regulated trade across vast reaches of our continent; instead its predominant use is as a divination tool, relating the days of its practitioners to the beginning of the cosmos.</p>
