@@ -31,7 +31,3 @@ layout: post
 <p>The period of Sothis's disappearance lasts for 70 days, and it is in accordance with the dry season of the Nile valley. The star's reappearance in the night sky marks the beginning of the wet season, and thus a period of renewal. Notably, 70 days is the equivalent amount of days involved in a mummification process. Many Egyptologists connect the two, reading the star's absence as a model for the dead being prepared for rebirth.</p>
 
 <p>In order to estimate the year length, ancient Egyptians likely counted the days between the re-appearance of Sothis. However, this was not simply a "count one time" and you're done. Like any observation, the reappearance of Sothis is shaped by both the observer and environmental conditions. Had both days of Sothis's reappearance been clear days, the observer may have counted 365 days, but had the conditions been hazy, or the observer's eyesight deteriorating, they may have counted 366 days.</p>
-
-<h3>The Egyptians and Greeks</h3>
-
-<p>The history of the Egyptian and Greco-Roman empires are beyond the scope of this writing. However, their scholars were widely collaborative and relevant. In 238 BCE, the Greek astronomer Hipparchus, who worked in both Rhodes (Greek city) and Alexandria (Egyptian city), used his own observation of days from equinox to equinox, to estimate the year length was actually 365 days, 5 hours, 55 minutes, and 12 seconds.</p>
